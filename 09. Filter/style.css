@@ -1,0 +1,9 @@
+body{
+    text-align: center;
+}
+img{
+    background-size: cover;
+    height: 500;
+    width: 500px;
+    filter: blur(2px) grayscale(100%);
+}

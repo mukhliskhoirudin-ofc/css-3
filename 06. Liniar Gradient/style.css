@@ -1,0 +1,7 @@
+div{
+    width: 600px;
+    height: 300px;
+    /* background-color: salmon; */
+    margin: 50px auto;
+    background: linear-gradient(150deg,red, blue);
+}

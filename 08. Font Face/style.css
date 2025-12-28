@@ -1,0 +1,9 @@
+h1 {
+  font-size: 100px;
+  text-align: center;
+  font-family: "Alex Brush";
+}
+@font-face {
+  font-family: "Alex Brush";
+  src: url("AlexBrush-Regular.ttf") format("truetype");
+}
